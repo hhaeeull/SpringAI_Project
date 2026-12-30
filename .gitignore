@@ -34,3 +34,6 @@ build/
 
 # environment variable
 .env
+
+### 실행 중 생성되는 이미지 ###
+uploads/
